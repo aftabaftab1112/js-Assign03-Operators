@@ -1,0 +1,289 @@
+Q:01
+15 !== 15 && 8 * 2 !== 20 || 'hello' === 'world' && 10 > 15 || 6 === '6'
+false && true || false && false || false
+false || false ||false
+Ans: false
+console.log(15 !== 15 && 8 * 2 !== 20 || 'hello' === 'world' && 10 > 15 || 6 === '6');
+
+Q:02
+9 > 8 && 3 + 7 === 11 || 4 !== '4' && 10 - 2 === 8 || 5 * 3 === 15
+true && true || true && true ||true
+true || true || true
+Ans: true
+console.log(9 > 8 && 3 + 7 === 11 || 4 !== '4' && 10 - 2 === 8 || 5 * 3 === 15);
+
+Q:03
+0 === false && 7 * 2 === 14 || 'True' === true && 5 !== '5' || 6 + 6 === 12
+false && true || false && true || true
+false || false || true
+Ans: true
+console.log(0 === false && 7 * 2 === 14 || 'True' === true && 5 !== '5' || 6 + 6 === 12);
+
+Q:04
+'a' !== 'A' && 3 * 3 === 9 || 4 < 4 && 10 / 2 === 5 || 8 === '8'
+true && true || false && true ||false
+true || false || false
+Ans: true
+console.log('a' !== 'A' && 3 * 3 === 9 || 4 < 4 && 10 / 2 === 5 || 8 === '8');
+
+Q:05
+100 / 10 === 10 && 7 === 7 || 3 * 2 !== 7 && 'hello' === 'hello' || 9 > 12
+true && true || true && true || false
+true || true || false
+Ans: true 
+console.log(100 / 10 === 10 && 7 === 7 || 3 * 2 !== 7 && 'hello' === 'hello' || 9 > 12);
+
+Q:06
+20 / 4 === 5 && 3 + 5 === 8 || 8 === 8 && 'yes' !== 'YES' || 12 === '12'
+true && true || true && true || false
+true || true || false
+Ans: true
+console.log(20 / 4 === 5 && 3 + 5 === 8 || 8 === 8 && 'yes' !== 'YES' || 12 === '12');
+
+Q:07
+6 > 5 && 4 * 2 !== 10 || 7 === 6 + 1 && 'no' === 'yes' || 100 !== 100
+true && true || true && false || false
+true || false || false
+Ans: true
+console.log(6 > 5 && 4 * 2 !== 10 || 7 === 6 + 1 && 'no' === 'yes' || 100 !== 100);
+
+Q:08
+5 === '5' || 8 / 2 !== 5 && 4 + 6 === 11 || 9 === 8 + 1 && 'abc' !== 'ABC'
+false || true && true || true && true
+false || true || true
+Ans: true
+console.log(5 === '5' || 8 / 2 !== 5 && 4 + 6 === 11 || 9 === 8 + 1 && 'abc' !== 'ABC');
+
+Q:09
+true && false || 4 * 2 === 8 && 'hello' === 'hello' || 5 !== '5' && 3 < 5
+false || true && true || true & true
+false || true || true
+Ans:true
+console.log(true && false || 4 * 2 === 8 && 'hello' === 'hello' || 5 !== '5' && 3 < 5);
+
+Q:10
+false && true || 'red' === 'blue' && 5 + 5 === 10 || 6 === '6' && 9 > 8
+false || false && true || false && true
+false || false || false
+Ans: false 
+console.log(false && true || 'red' === 'blue' && 5 + 5 === 10 || 6 === '6' && 9 > 8);
+
+Q:11
+'dog' === 'dog' && 3 * 3 === 9 || false && 5 === 5 || 7 === '7'
+true && true || false && true || false
+true || false || false
+Ans: true
+console.log('dog' === 'dog' && 3 * 3 === 9 || false && 5 === 5 || 7 === '7');
+
+Q:12
+true || false && 4 * 4 === 16 || 'cat' !== 'dog' && 3 < 5 || 10 / 2 === 5
+true || false && true || ture && true ||true
+true || false || true || true
+Ans:true
+console.log(true || false && 4 * 4 === 16 || 'cat' !== 'dog' && 3 < 5 || 10 / 2 === 5);
+
+Q:13
+false && true || 5 * 3 === 15 || 6 > 8 && 7 + 1 === 8 || 'test' === 'test'
+false || true || false && true || true
+false || true || false || true
+Ans:true
+console.log(false && true || 5 * 3 === 15 || 6 > 8 && 7 + 1 === 8 || 'test' === 'test');
+
+Q:14
+true && false || 8 / 2 === 4 && 3 + 2 === 5 || 9 !== 9 && 'green' === 'green'
+false || true && true || false && true
+false || true || false
+Ans: true
+console.log(true && false || 8 / 2 === 4 && 3 + 2 === 5 || 9 !== 9 && 'green' === 'green');
+
+Q:15
+false && 5 > 10 || 7 === '7' && 4 * 5 === 20 || true && false
+false && false || false && true || false
+false || false || false 
+Ans: false
+console.log(false && 5 > 10 || 7 === '7' && 4 * 5 === 20 || true && false);
+
+Q:16
+true && 'hello' === 'hello' || 9 * 2 === 18 && 6 + 2 === 8 || false && 7 > 3
+true && true || true && true || false && true
+true || true || false
+Ans: true
+console.log(true && 'hello' === 'hello' || 9 * 2 === 18 && 6 + 2 === 8 || false && 7 > 3);
+
+Q:17
+'apple' === 'apple' && 2 + 3 === 5 || false && true || 10 - 5 === 5 || 5 === '5'
+true && true || false && true || true || false 
+true || false || true || false 
+Ans: true
+console.log('apple' === 'apple' && 2 + 3 === 5 || false && true || 10 - 5 === 5 || 5 === '5');
+
+Q:18
+'apple' === 'apple' && 3 + 4 === 7 || 6 * 2 !== 12 && 10 - 5 === 5 || 'Java' !== 'java'
+true && true || false && false || true
+true || false || true
+Ans: true
+console.log('apple' === 'apple' && 3 + 4 === 7 || 6 * 2 !== 12 && 10 - 5 === 5 || 'Java' !== 'java');
+
+Q:19
+true && true || false && true || true
+true || false || true
+Ans: true
+console.log(true && true || false && true || true);
+
+Q:20
+true || false || true
+Ans: true
+console.log(true || false || true);
+
+Q:21
+'apple' === 'apple' && 3 + 4 === 7 || 6 * 2 !== 12 && 10 - 5 === 5 || 'Java' !== 'java'
+true && true || false && true || true
+true || false || true
+Ans: true
+console.log('apple' === 'apple' && 3 + 4 === 7 || 6 * 2 !== 12 && 10 - 5 === 5 || 'Java' !== 'java');
+
+Q:22
+15 * 2 !== 30 && 5 === 5 || 'cat' === 'dog' && 7 / 2 === 3.5 || 20 > 10
+false && true || false && true || true
+false || false || true
+Ans: true
+console.log(15 * 2 !== 30 && 5 === 5 || 'cat' === 'dog' && 7 / 2 === 3.5 || 20 > 10);
+
+Q:23
+false && true || false && true || true
+false || false || true
+Ans: true
+console.log(false && true || false && true || true);
+
+Q:24
+false || false || true
+Ans: true
+console.log(false || false || true);
+
+Q:25
+8 * 3 === 24 && 100 / 10 === 10 || 'red' !== 'green' && 9 + 1 === 10 || 5 === 5
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log(8 * 3 === 24 && 100 / 10 === 10 || 'red' !== 'green' && 9 + 1 === 10 || 5 === 5);
+
+Q:26
+10 > 8 && 7 * 2 === 14 || 3 - 1 === 2 && 'sun' === 'sun' || 'hello' !== 'HELLO'
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log(10 > 8 && 7 * 2 === 14 || 3 - 1 === 2 && 'sun' === 'sun' || 'hello' !== 'HELLO');
+
+Q:27
+0 !== '0' && 9 + 5 === 14 || 3 * 3 === 9 && 'apple' === 'apple' || 12 / 3 === 4
+true && true || true && true || true
+true || true || true
+Ans: true 
+console.log(0 !== '0' && 9 + 5 === 14 || 3 * 3 === 9 && 'apple' === 'apple' || 12 / 3 === 4);
+
+Q: 28
+'hi' !== 'HI' && 7 + 2 === 9 || 10 / 2 === 5 && 'bar' !== 'bar' || 3 > 4
+true && true || true && false || false
+true || false || false
+Ans: true
+console.log('hi' !== 'HI' && 7 + 2 === 9 || 10 / 2 === 5 && 'bar' !== 'bar' || 3 > 4);
+
+Q: 29
+100 / 5 === 20 && 'dog' !== 'dog' || 12 * 2 === 24 && 9 === 9 || 'red' === 'blue'
+true && false || true && true || false
+false || true || false
+Ans: true
+console.log(100 / 5 === 20 && 'dog' !== 'dog' || 12 * 2 === 24 && 9 === 9 || 'red' === 'blue');
+
+Q:30
+'true' !== true && 4 + 6 === 10 || 8 / 4 === 2 && 15 - 5 === 10 || 'yes' === 'YES'
+false && true || true && true || false
+false || true || false
+Ans: true
+console.log('true' !== true && 4 + 6 === 10 || 8 / 4 === 2 && 15 - 5 === 10 || 'yes' === 'YES');
+
+Q:31
+5 * 5 === 25 && 3 - 1 === 2 || 20 !== '20' && 10 === 10 || 'test' !== 'TEST'
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log(5 * 5 === 25 && 3 - 1 === 2 || 20 !== '20' && 10 === 10 || 'test' !== 'TEST');
+
+Q:32
+'cat' !== 'dog' && 4 * 5 === 20 || 7 + 2 === 9 && 2 !== 1 || 12 / 3 === 4
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log('cat' !== 'dog' && 4 * 5 === 20 || 7 + 2 === 9 && 2 !== 1 || 12 / 3 === 4);
+
+Q:33 
+9 > 8 && 6 * 2 === 12 || 3 + 7 !== 10 && 'apple' === 'apple' || 6 === '6'
+true && true || false && true || false
+true || false || false
+Ans: true
+console.log(9 > 8 && 6 * 2 === 12 || 3 + 7 !== 10 && 'apple' === 'apple' || 6 === '6');
+
+Q:34
+'hello' === 'hello' && 4 * 3 === 12 || 10 / 5 === 2 && 5 !== 5 || 'world' !== 'WORLD'
+true && true || true && false || true
+true || false || true
+Ans: true
+console.log('hello' === 'hello' && 4 * 3 === 12 || 10 / 5 === 2 && 5 !== 5 || 'world' !== 'WORLD');
+
+Q:35
+20 - 5 === 15 && 'a' !== 'A' || 3 * 2 === 6 && 5 === '5' || 7 > 6
+true && true || true && false || true
+true || false || true
+Asn: true
+console.log(20 - 5 === 15 && 'a' !== 'A' || 3 * 2 === 6 && 5 === '5' || 7 > 6);
+
+Q:36
+4 + 4 === 8 && 6 * 3 === 18 || 5 !== '5' && 'dog' === 'dog' || 12 === 12
+true && true || true && true || true
+true || true || true 
+Ans: true
+console.log(4 + 4 === 8 && 6 * 3 === 18 || 5 !== '5' && 'dog' === 'dog' || 12 === 12);
+
+Q:37
+'false' === 'false' && 10 - 4 === 6 || 3 / 3 === 1 && 7 === 7 || 8 * 2 === 16
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log('false' === 'false' && 10 - 4 === 6 || 3 / 3 === 1 && 7 === 7 || 8 * 2 === 16);
+
+Q:38
+'blue' !== 'green' && 9 + 6 === 15 || 5 === 5 && 8 / 4 === 2 || 'apple' === 'banana'
+true && true || true && true || false
+true || true || false
+Ans: true
+console.log('blue' !== 'green' && 9 + 6 === 15 || 5 === 5 && 8 / 4 === 2 || 'apple' === 'banana');
+
+Q:39
+8 * 2 === 16 && 5 + 4 === 9 || 6 === '6' && 10 - 3 === 7 || 7 * 2 !== 16
+true && true || false && true || true
+true || false || true
+Ans: true
+
+Q:40
+5 + 2 === 7 && 'red' === 'red' || 3 * 4 === 12 && 'dog' !== 'cat' || 10 - 5 === 5
+true && true || true && true || true
+true || true || true
+Ans: true
+console.log(5 + 2 === 7 && 'red' === 'red' || 3 * 4 === 12 && 'dog' !== 'cat' || 10 - 5 === 5);
+
+Q:41
+7 * 3 === 21 && 12 / 4 === 3 || 5 + 6 === 11 && 'blue' !== 'green' || 'yes' !== 'YES'
+
+Q:42
+'false' === false && 4 * 2 === 8 || 3 - 2 === 1 && 10 / 5 === 2 || 'a' !== 'A'
+false && true || true && true || true
+false || true || true
+Ans: true
+console.log('false' === false && 4 * 2 === 8 || 3 - 2 === 1 && 10 / 5 === 2 || 'a' !== 'A');
+
+Q:43
+6 + 6 === 12 && 'yellow' === 'yellow' || 8 !== 8 && 3 * 3 === 9 || 'hello' !== 'HELLO';
+true && true || false && true || true
+true || false || true
+Ans: true
+console.log(true);
